@@ -1,0 +1,40 @@
+{
+  "slam": {
+    "voxel_size": 0.05,
+    "max_depth": 100.0,
+    "icp_threshold": 0.02,
+    "icp_max_iterations": 50,
+    "remove_outliers": true,
+    "outlier_nb_neighbors": 20,
+    "outlier_std_ratio": 2.0,
+    "estimate_normals": true,
+    "normal_search_radius": 0.1,
+    "normal_max_nn": 30
+  },
+  "planning": {
+    "robot_radius": 0.5,
+    "rrt_step_size": 1.0,
+    "rrt_max_iterations": 5000,
+    "rrt_goal_sample_rate": 0.1,
+    "astar_grid_size": 0.5,
+    "collision_check_points": 10
+  },
+  "bounds": {
+    "x": [-50, 50],
+    "y": [-50, 50],
+    "z": [0, 30]
+  },
+  "visualization": {
+    "point_size": 2,
+    "window_width": 1024,
+    "window_height": 768,
+    "background_color": [1.0, 1.0, 1.0]
+  },
+  "drone": {
+    "max_speed": 5.0,
+    "max_acceleration": 2.0,
+    "lidar_fov_h": 3.14159,
+    "lidar_fov_v": 1.047,
+    "lidar_max_range": 100.0
+  }
+}
